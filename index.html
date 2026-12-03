@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prism Bear Group games</title>
-<meta name="description" content="Free games from Prism Bear Group: Digdoku, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
+<meta name="description" content="Free games from Prism Bear Group: Glaze Mahjong, Treasure Dig, Treasure Rivals, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
 <meta property="og:title" content="Prism Bear Group games">
-<meta property="og:description" content="Free games: Digdoku, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
-<meta property="og:image" content="digdoku.jpg">
+<meta property="og:description" content="Free games: Glaze Mahjong, Treasure Dig, Treasure Rivals, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
+<meta property="og:image" content="glaze.jpg">
 <style>
 @font-face{font-family:Lilita;src:url(LilitaOne-Regular.ttf) format("truetype");font-display:swap}
 :root{--bg:#1e1430;--card:#2b1f45;--ink:#fff;--muted:#cfc6e6;--gold:#ffd640;--btn:#ffd640;--btnink:#1e1430;--alt:#3d2f60}
@@ -36,12 +36,33 @@ footer a{color:var(--gold)}
   <p class="sub">Free games. No download needed to play in your browser.</p>
 
   <section class="game">
-    <img src="digdoku.jpg" alt="Digdoku: two treasure hunters digging rival islands beside a coloured puzzle map" width="1200" height="675">
+    <img src="glaze.jpg" alt="Glaze Mahjong: glazed ceramic tiles stacked in layers on a dark table" width="1200" height="675">
     <div class="body">
-      <h2>Digdoku: Treasure Race</h2>
-      <p>A logic puzzle with a rival. Every right X you place digs up Captain Ruby's treasure, and she is solving the same map to dig up yours.</p>
-      <a class="btn play" data-k="dig-web" href="https://playgama.ai/play/awy35uhvlxcvfu">Play free in your browser</a>
+      <h2>Glaze Mahjong</h2>
+      <p>Tile solitaire with glazed ceramic tiles. Match the pairs, clear the layers, and listen to it all click into place. New: real sound and music.</p>
+      <a class="btn play" data-k="glaze-web" href="https://playgama.ai/play/vizou3zkdn2ujs">Play free in your browser</a>
+      <a class="btn store" data-k="glaze-play" href="https://play.google.com/store/apps/details?id=com.prismbeargroup.glazemahjong">Get it on Google Play</a>
       <p class="note">New. On Playgama, desktop or phone, either way up.</p>
+    </div>
+  </section>
+
+  <section class="game">
+    <img src="treasure-dig.jpg" alt="Treasure Dig: a sandy island with dug holes, numbered signs and a glint of gold" width="1200" height="675" loading="lazy">
+    <div class="body">
+      <h2>Treasure Dig</h2>
+      <p>Dig the island by the numbers. Every sign tells you how much treasure is buried next to it; read them right and you never waste a spade.</p>
+      <a class="btn play" data-k="dig-web" href="https://playgama.ai/play/ntet5xsxgjmpyi">Play free in your browser</a>
+      <p class="note">On Playgama, desktop or phone, either way up. Also on CrazyGames.</p>
+    </div>
+  </section>
+
+  <section class="game">
+    <img src="rivals.jpg" alt="Treasure Rivals: Captain Ruby with a spade beside a coloured puzzle map" width="1200" height="675" loading="lazy">
+    <div class="body">
+      <h2>Treasure Rivals</h2>
+      <p>A logic puzzle with a rival. Every right answer digs up Captain Ruby's treasure, and she is solving the same map to dig up yours.</p>
+      <a class="btn store" data-k="rivals-play" href="https://play.google.com/store/apps/details?id=com.prismbeargroup.digdoku">Get it on Google Play</a>
+      <p class="note">Android only for now.</p>
     </div>
   </section>
 
@@ -86,7 +107,7 @@ footer a{color:var(--gold)}
     var a=links[i], k=a.getAttribute('data-k');
     a.addEventListener('click',(function(key){ return function(){ send('tap-'+key); }; })(k));
     if(!from)continue;
-    if(k==='robot-play'||k==='dam-play')a.href+='&referrer='+encodeURIComponent('utm_source='+from+'&utm_medium=social&utm_content=links_page');
+    if(k==='robot-play'||k==='dam-play'||k==='glaze-play'||k==='rivals-play')a.href+='&referrer='+encodeURIComponent('utm_source='+from+'&utm_medium=social&utm_content=links_page');
     else if(k==='dam-web')a.href+='?src='+from;
   }
 })();
