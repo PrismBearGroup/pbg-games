@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prism Bear Group games</title>
-<meta name="description" content="Free games from Prism Bear Group: Glaze Mahjong, Treasure Dig, Treasure Rivals, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
+<meta name="description" content="Free games from Prism Bear Group: Lemon Tree Mahjong, Glaze Mahjong, Treasure Dig, Treasure Rivals, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
 <meta property="og:title" content="Prism Bear Group games">
-<meta property="og:description" content="Free games: Glaze Mahjong, Treasure Dig, Treasure Rivals, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
+<meta property="og:description" content="Free games: Lemon Tree Mahjong, Glaze Mahjong, Treasure Dig, Treasure Rivals, Robot Ate My City and Dam Clan. Play in your browser or on Android.">
 <meta property="og:image" content="glaze.jpg">
 <style>
 @font-face{font-family:Lilita;src:url(LilitaOne-Regular.ttf) format("truetype");font-display:swap}
@@ -34,6 +34,17 @@ footer a{color:var(--gold)}
 <main>
   <h1>PRISM BEAR GROUP</h1>
   <p class="sub">Free games. No download needed to play in your browser.</p>
+
+  <section class="game">
+    <a href="lemon-tree-mahjong/"><img src="lemon-tree-mahjong/cover-1200.jpg" alt="Lemon Tree Mahjong: painted tiles on a blue and white tiled border, with lemons and a lemon tree in a pot" width="1200" height="675"></a>
+    <div class="body">
+      <h2>Lemon Tree Mahjong</h2>
+      <p>A pairs game in the mahjong solitaire family. Match free tiles on painted blue and white boards and grow a lemon tree as you clear them. No timer, free undo.</p>
+      <a class="btn play" data-k="lemon-web" href="https://playgama.ai/play/vizou3zkdn2ujs">Play free in your browser</a>
+      <a class="btn store" data-k="lemon-play" href="https://play.google.com/store/apps/details?id=com.prismbeargroup.glazemahjong">Get it on Google Play</a>
+      <p class="note"><a href="lemon-tree-mahjong/" style="color:var(--gold)">More about the game</a>. On Playgama, desktop or phone.</p>
+    </div>
+  </section>
 
   <section class="game">
     <img src="glaze.jpg" alt="Glaze Mahjong: glossy white ceramic tiles stacked in a pyramid on yellow" width="1200" height="675">
@@ -107,7 +118,7 @@ footer a{color:var(--gold)}
     var a=links[i], k=a.getAttribute('data-k');
     a.addEventListener('click',(function(key){ return function(){ send('tap-'+key); }; })(k));
     if(!from)continue;
-    if(k==='robot-play'||k==='dam-play'||k==='glaze-play'||k==='rivals-play')a.href+='&referrer='+encodeURIComponent('utm_source='+from+'&utm_medium=social&utm_content=links_page');
+    if(k==='robot-play'||k==='dam-play'||k==='glaze-play'||k==='rivals-play'||k==='lemon-play')a.href+='&referrer='+encodeURIComponent('utm_source='+from+'&utm_medium=social&utm_content=links_page');
     else if(k==='dam-web')a.href+='?src='+from;
   }
 })();
